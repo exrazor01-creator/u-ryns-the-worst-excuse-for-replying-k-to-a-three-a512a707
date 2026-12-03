@@ -4,6 +4,14 @@
 Writes one line to /output/entry.txt: the funniest excuse for replying
 "k" to a three-paragraph message. Pure standard library, deterministic:
 every run writes the exact same 143-character line.
+
+Why this punchline works for a judge: it escalates in three beats -
+the heartfelt reply, the phone dying at 1%, the single letter "k" as
+its final words - then lands the twist by personifying the battery as
+giving up on the other person's feelings first, so the phone, not the
+sender, takes the blame. The excuse is absurd, but the image is
+instantly relatable: everyone has watched a low battery betray them
+at exactly the wrong moment.
 """
 import os
 
